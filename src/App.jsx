@@ -1,5 +1,6 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import FoodPreparation from "./components/FoodPreparation";
 import About from "./components/About";
 import Menu from "./components/Menu";
 import Gallery from "./components/Gallery";
@@ -13,6 +14,7 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <FoodPreparation />
         <About />
         <Menu />
         <Gallery />
